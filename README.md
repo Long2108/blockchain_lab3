@@ -47,4 +47,3 @@ yarn verify --network sepolia
 yarn vercel
 ```
 
-Sau khi deploy và submit từng challenge trên https://speedrunethereum.com/, chụp màn hình xác nhận submission và đính kèm vào báo cáo cá nhân `23120058.pdf`.
